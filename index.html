@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="rus">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<link rel="stylesheet" href="style.css" />
+		<!--подключение js файла происходит перед закрывающим тегом body-->
+		<title>Сайт-визитка</title>
+	</head>
+
+	<body>
+		<div class="container">
+			<h1>Обо мне</h1>
+			<p>
+				Меня зовут Ирина, и я начинающий веб-разработчик. Мне пока нравится
+				изучать HTML, CSS и JavaScript.
+			</p>
+			<h2>Всё необходимое для моего существования (мои интересы)</h2>
+			<ul>
+				<li>Прослушивание музыки</li>
+				<li>Еда</li>
+				<li>Сон</li>
+			</ul>
+			<p>Внизу птиц vv</p>
+			<img src="img/птиц.png" width="300" height="300" />
+			<h2>Связаться со мной</h2>
+			<form action="/send-message.php" method="post">
+				<label>Имя: <input type="text" name="name" required /></label><br />
+				<label>Email: <input type="email" name="email" required /></label><br />
+				<label>Сообщение: <textarea name="message" rows="5"></textarea></label
+				><br />
+				<input id="inbut" type="submit" value="Отправить" />
+			</form>
+			<p>Мои предыдущие <a href="project.html">проекты</a></p>
+			<button id="myBtn">Нажми меня</button>
+			<button id="myBtn1">Кликер</button>
+		</div>
+	</body>
+	<script src="script.js"></script>
+</html>
